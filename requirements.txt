@@ -1,0 +1,4 @@
+requests
+schedule
+openpyxl
+python-dotenv
