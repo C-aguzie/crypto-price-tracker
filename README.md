@@ -81,7 +81,7 @@ Tracked at: 2025-04-26 14:00 UTC
 ```
 
 ## Screenshot
-![Terminal output](screenshots/terminal.png)
-![Alert email](screenshots/alert_email.png)
+![Terminal output](screenshot/terminal.png)
+![Alert email](screenshot/alert_email.png)
 
 ## Extensible to any coin on CoinGecko — over 10,000 supported
