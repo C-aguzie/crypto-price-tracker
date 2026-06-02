@@ -25,7 +25,7 @@ Built this as part of a Python automation portfolio — wanted something that ac
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/crypto-tracker.git
+git clone https://github.com/C-aguzie/crypto-tracker.git
 cd crypto-tracker
 pip install -r requirements.txt
 ```
